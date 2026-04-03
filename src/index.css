@@ -46,7 +46,7 @@
 
   /* Responsive Variables */
   --sidebar-width: 260px;
-  --content-margin: calc(var(--sidebar-width) + 1rem);
+  --content-margin: var(--sidebar-width);
 }
 
 @media (max-width: 1024px) {

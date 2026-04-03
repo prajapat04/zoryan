@@ -45,15 +45,16 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         className={`glass-card sidebar ${isOpen ? 'open' : ''}`} 
         style={{ 
           width: '260px', 
-          height: 'calc(100vh - 2rem)', 
-          margin: '1rem',
+          height: '100vh', 
+          margin: 0,
           display: 'flex',
           flexDirection: 'column',
           padding: '1.5rem',
           position: 'fixed',
           zIndex: 100,
           transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-          left: 0
+          left: 0,
+          borderRadius: 0
         }}
       >
         <div className="sidebar-header" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '2.5rem' }}>

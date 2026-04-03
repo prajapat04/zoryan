@@ -12,14 +12,17 @@ const Header: React.FC<HeaderProps> = ({ onToggleSidebar }) => {
   return (
     <header className="glass-card header" style={{ 
       position: 'sticky',
-      top: '1rem',
-      margin: '1rem 1rem 1rem var(--content-margin)',
-      padding: '0.75rem 1.5rem',
+      top: 0,
+      margin: '0 0 0 var(--sidebar-width)',
+      padding: '1rem 1.5rem',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'space-between',
       zIndex: 90,
-      transition: 'margin 0.3s cubic-bezier(0.4, 0, 0.2, 1)'
+      transition: 'margin 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+      borderRadius: 0,
+      borderTop: 'none',
+      borderLeft: 'none'
     }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flex: 1 }}>
         <button 
